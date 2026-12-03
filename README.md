@@ -1,6 +1,6 @@
-# SYNCBY
+# SYNCBY（シンクビー）
 
-Macの音楽ライブラリを、Wi-FiでAndroidへそのまま同期するアプリ。
+SYNCBY（シンクビー）は、Macの音楽ライブラリを、Wi-FiでAndroidへそのまま同期するアプリ。
 プレイリストもジャケットも一緒に。ケーブル不要、クラウド不要。
 
 Sync your Mac music library to Android over Wi-Fi — playlists and artwork included. No cables, no cloud.
